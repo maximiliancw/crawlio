@@ -1,6 +1,12 @@
 # crawlio
 Asynchronous web crawling and scraping with Python for minimalists
 
+> [!WARNING]
+> **This project is archived and no longer maintained.** The last release on PyPI (2.3.3) is yanked.
+> For new projects, use [Scrapling](https://github.com/D4Vinci/Scrapling), [Crawl4AI](https://github.com/unclecode/crawl4ai),
+> [Crawlee for Python](https://github.com/apify/crawlee-python) or [Scrapy](https://github.com/scrapy/scrapy).
+> This package is unrelated to [crawlio.app](https://crawlio.app/).
+
 ## Features
 
 - Crawling: download an entire website in just a few seconds
